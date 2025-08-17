@@ -148,7 +148,11 @@ SELECT Location, AVG(Experience_Years) AS avg_experience
 FROM [Employee data]
 GROUP BY Location;
 
-
+--24. min Salary by Job Title
+SELECT Job_Title, min(Salary) AS min_salary
+FROM [Employee data]
+GROUP BY Job_Title
+ORDER BY min_salary DESC;
 
 
 
